@@ -10,7 +10,7 @@ import { Input } from '../ui/input';
 
 export const SignupForm = () => {
   return (
-    <Card className='w-full max-w-xs'>
+    <Card className='w-full max-w-xs bg-transparent backdrop-blur-sm'>
       <CardHeader>
         <CardTitle>Create your account</CardTitle>
         <CardDescription className='text-muted-foreground'>
