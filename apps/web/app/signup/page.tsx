@@ -6,7 +6,7 @@ const SignupPage = () => {
     <div className='flex min-h-screen flex-col items-center justify-center gap-2 bg-[url(/background.svg)] bg-cover bg-center p-4'>
       <SignupForm />
 
-      <p className='text-foreground bg-background text-sm'>
+      <p className='text-muted-foreground bg-background text-sm'>
         Already have an account?{' '}
         <Link
           href='/login'
