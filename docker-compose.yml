@@ -1,0 +1,12 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: socially_db
+    environment:
+      POSTGRES_USER: socially
+      POSTGRES_PASSWORD: socially
+      POSTGRES_DB: socially
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./data:/var/lib/postgresql/data
